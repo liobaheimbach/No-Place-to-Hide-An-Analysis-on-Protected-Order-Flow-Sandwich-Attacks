@@ -1,0 +1,4 @@
+# Packages imported by evm/reorg. duckdb as in ../../requirements.txt, polars as
+# pinned for evm/backrun.
+duckdb==1.5.2
+polars==1.42.1

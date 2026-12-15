@@ -1,0 +1,8 @@
+# Packages imported by the two clustering scripts, at the versions of the
+# authors' environment (Python 3.14.4, `pip freeze`, December 2026).
+evmole==0.9.3
+matplotlib==3.11.1
+numpy==2.5.1
+pyevmasm==0.2.3
+scikit-learn==1.9.0
+web3==7.16.0

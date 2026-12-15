@@ -1,0 +1,6 @@
+# Packages imported by the analysis scripts in this directory, at the versions
+# of the authors' environment (Python 3.14.4). The collector uses the
+# repository's top-level requirements.txt.
+duckdb==1.5.2
+matplotlib==3.11.1
+numpy==2.5.1

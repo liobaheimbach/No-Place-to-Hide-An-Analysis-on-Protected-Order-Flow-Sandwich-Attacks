@@ -1,0 +1,14 @@
+# Python packages imported by evm/ (except evm/backrun, evm/clustering,
+# evm/reorg and the evm/tron_mempool analysis scripts, which have their own
+# requirements.txt) and solana/.
+# Versions of the environment used for the paper (Python 3.14.4).
+# requirements-lock.txt pins these plus every transitive dependency.
+# Optional: based58 (faster base58 decoding in solana/ingest/fetch_swaps_solana.py).
+aiohttp==3.14.3
+base58==2.1.1
+duckdb==1.5.2
+numpy==2.5.1
+orjson==3.11.9
+pandas==3.0.5
+scipy==1.18.1
+solders==0.28.0

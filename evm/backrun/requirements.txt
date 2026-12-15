@@ -1,0 +1,6 @@
+# Packages imported by the evm/backrun Python scripts outside fetch_and_process/
+# (the two fetch_and_process scripts are `uv run --script` files that pin their
+# own dependencies). Versions of the environment used for the paper (Python 3.14).
+polars==1.42.1
+requests==2.34.2
+tqdm==4.68.4
